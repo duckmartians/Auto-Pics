@@ -97,7 +97,7 @@ Plans pay for the automation tool only - you still need a Google account with Go
 
 ---
 
-## Requirements &amp; details
+## Requirements and details
 
 | | |
 |---|---|
@@ -164,5 +164,7 @@ Yes, within the first 24 hours after payment - try the free Basic plan first. De
 - [See every app](https://duckspace.net/en/apps/)
 
 ---
+
+<p align="center"><a href="https://duckspace.net/en/">duckspace.net</a> · <a href="https://www.youtube.com/@duckmartians">YouTube</a> · <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a></p>
 
 <sub>Auto Pics is an independent tool, not affiliated with, sponsored or endorsed by Google. Google, Google Pics and Gemini are trademarks of Google LLC. You are responsible for complying with Google’s terms.</sub>

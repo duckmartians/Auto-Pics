@@ -165,4 +165,6 @@ Có, trong 24 giờ đầu sau khi thanh toán - hãy dùng gói Basic để ki�
 
 ---
 
+<p align="center"><a href="https://duckspace.net/">duckspace.net</a> · <a href="https://www.youtube.com/@duckmartians">YouTube</a> · <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a></p>
+
 <sub>Auto Pics là công cụ độc lập, không liên kết và không được Google tài trợ hoặc xác nhận. Google, Google Pics và Gemini là thương hiệu của Google LLC. Bạn tự chịu trách nhiệm tuân thủ điều khoản của Google.</sub>
